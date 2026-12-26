@@ -1,0 +1,6 @@
+order_id,customer,product,price,quantity,total_sales
+101,Nitin,Laptop,50000,1,50000
+102,Mayank,Phone,20000,2,40000
+103,Harsh,Tablet,15000,1,15000
+104,Harshit,Laptop,60000,1,60000
+105,Piyush,Phone,25000,3,75000

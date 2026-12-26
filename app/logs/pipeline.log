@@ -1,0 +1,25 @@
+2026-12-26 20:21:09,180 | INFO | sales_pipeline | PIPELINE_STARTED
+2026-12-26 20:21:09,180 | INFO | sales_pipeline | EXTRACTION_STARTED
+2026-12-26 20:21:09,202 | INFO | sales_pipeline | EXTRACTION_COMPLETED | records=5
+2026-12-26 20:21:09,202 | INFO | sales_pipeline | TRANSFORMATION_STARTED
+2026-12-26 20:21:09,206 | INFO | sales_pipeline | TRANSFORMATION_COMPLETED | records =5
+2026-12-26 20:21:09,206 | INFO | sales_pipeline | VALIDATION_STARTED
+2026-12-26 20:21:09,206 | ERROR | sales_pipeline | PIPELINE_FAILED
+Traceback (most recent call last):
+  File "C:\Users\Nitin Mishra\OneDrive\Desktop\projects\ai-data-pipeline-investigator\app\simulator\pipeline.py", line 124, in run_pipeline
+    validate_data(transformed_df)
+  File "C:\Users\Nitin Mishra\OneDrive\Desktop\projects\ai-data-pipeline-investigator\app\simulator\pipeline.py", line 81, in validate_data
+    if df.isnull().any():
+  File "C:\Users\Nitin Mishra\OneDrive\Desktop\projects\ai-data-pipeline-investigator\venv\lib\site-packages\pandas\core\generic.py", line 1580, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-12-26 20:23:33,204 | INFO | sales_pipeline | PIPELINE_STARTED
+2026-12-26 20:23:33,204 | INFO | sales_pipeline | EXTRACTION_STARTED
+2026-12-26 20:23:33,223 | INFO | sales_pipeline | EXTRACTION_COMPLETED | records=5
+2026-12-26 20:23:33,224 | INFO | sales_pipeline | TRANSFORMATION_STARTED
+2026-12-26 20:23:33,225 | INFO | sales_pipeline | TRANSFORMATION_COMPLETED | records =5
+2026-12-26 20:23:33,225 | INFO | sales_pipeline | VALIDATION_STARTED
+2026-12-26 20:23:33,291 | INFO | sales_pipeline | VALIDATION_COMPLETED
+2026-12-26 20:23:33,291 | INFO | sales_pipeline | LOADING_STARTED
+2026-12-26 20:23:33,305 | INFO | sales_pipeline | LOADING_COMPLETED | file=data\processed\processed_orders.csv | records=5
+2026-12-26 20:23:33,305 | INFO | sales_pipeline | PIPELINE_COMPLETED_SUCCESSFULLY
